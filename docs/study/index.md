@@ -26,10 +26,10 @@ courseLinks:
     link: https://github.com/ForeverHaibara/Fudan-Courses
     icon: https://fduguidebook.com/icons/Github-Dark.svg
     desc: from ForeverHaibara
-  - text: 香蕉空间
-    link: https://www.bananaspace.org/wiki/%E7%94%A8%E6%88%B7:Solution
-    icon: https://images.weserv.nl/?url=www.bananaspace.org/favicon.ico
-    desc: 中文数学社区
+  - text: 复旦数学资源库
+    link: https://fdmathpage.com/
+    icon: mdi:function-variant
+    desc: 数学专业课程资料与讨论室
 guideLinks:
   - text: FDU CS 自学指南
     link: https://fdu-open-exam.gitbook.io/csdiy
@@ -92,7 +92,7 @@ import LinkList from "/.vitepress/components/unique/LinkList.vue";
 - Awesome-Fudan：复旦课程相关代码仓库
 - 大数据笔记分享：from Snivallus
 - 大数据笔记分享：from ForeverHaibara
-- 香蕉空间：中文数学社区
+- 复旦数学资源库：数学专业课程资料与讨论室
 - FDU CS 自学指南：复旦计算机类课程自学指南
 - CS101：复旦大学计算机入门指南
 - PCS 服务队：计算机相关问题解决指南
